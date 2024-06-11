@@ -5,10 +5,13 @@ A web server is a piece of software (and often the hardware it runs on) that ser
 
 * Here’s how it works:
 
-Receives Requests: When you type a URL in your browser and hit enter, your browser sends a request to a web server.
-Processes Requests: The web server processes this request. If it’s a request for a static file like an HTML page, image, or CSS file, the web server finds the file and sends it back to the browser.
-Responds: The browser receives the file and displays it to you.
-Common web servers include Apache, Nginx, and Microsoft’s Internet Information Services (IIS).
+- Receives Requests: When you type a URL in your browser and hit enter, your browser sends a request to a web server.
+
+- Processes Requests: The web server processes this request. If it’s a request for a static file like an HTML page, image, or CSS file, the web server 
+                      finds the file and sends it back to the browser.
+
+- Responds: The browser receives the file and displays it to you. Common web servers include Apache, Nginx, and Microsoft’s Internet Information Services 
+           (IIS).
 
 # Application Server
 
@@ -16,11 +19,15 @@ An application server is more complex. It does everything a web server does, but
 
 * Here's a simple explanation:
 
-Handles Business Logic: An application server can process business logic. This means it can take user input, process it (e.g., access a database, perform calculations), and generate dynamic content.
-Integrates with Databases: It can communicate with databases to fetch and store data as needed by the application.
-Supports Various Protocols: While a web server typically uses HTTP/HTTPS, an application server might support other protocols like RMI (Remote Method Invocation), JMS (Java Message Service), etc.
-Middleware Services: It often provides services like transaction management, messaging, and security which are essential for enterprise applications.
-Common application servers include Apache Tomcat, JBoss, WebSphere, and WebLogic.
+- Handles Business Logic: An application server can process business logic. This means it can take user input, process it (e.g., access a database, 
+                          perform calculations), and generate dynamic content.
+
+- Integrates with Databases: It can communicate with databases to fetch and store data as needed by the application.                              
+                             Supports Various Protocols: While a web server typically uses HTTP/HTTPS, an application server might support other 
+                             protocols like RMI (Remote Method Invocation), JMS (Java Message Service), etc.
+
+- Middleware Services: It often provides services like transaction management, messaging, and security which are essential for enterprise applications.
+                       Common application servers include Apache Tomcat, JBoss, WebSphere, and WebLogic.
 
 ## Differences Between Web Server and Application Server
 1. Purpose:
