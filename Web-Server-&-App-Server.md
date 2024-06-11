@@ -1,6 +1,9 @@
 
 # Web Server
-A web server is a piece of software (and often the hardware it runs on) that serves web pages to users upon request. Here’s how it works:
+
+A web server is a piece of software (and often the hardware it runs on) that serves web pages to users upon request. 
+
+* Here’s how it works:
 
 Receives Requests: When you type a URL in your browser and hit enter, your browser sends a request to a web server.
 Processes Requests: The web server processes this request. If it’s a request for a static file like an HTML page, image, or CSS file, the web server finds the file and sends it back to the browser.
@@ -8,7 +11,10 @@ Responds: The browser receives the file and displays it to you.
 Common web servers include Apache, Nginx, and Microsoft’s Internet Information Services (IIS).
 
 # Application Server
-An application server is more complex. It does everything a web server does, but it also provides additional functionality needed to run dynamic applications. Here's a simple explanation:
+
+An application server is more complex. It does everything a web server does, but it also provides additional functionality needed to run dynamic applications. 
+
+* Here's a simple explanation:
 
 Handles Business Logic: An application server can process business logic. This means it can take user input, process it (e.g., access a database, perform calculations), and generate dynamic content.
 Integrates with Databases: It can communicate with databases to fetch and store data as needed by the application.
