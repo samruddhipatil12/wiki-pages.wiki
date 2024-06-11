@@ -21,22 +21,27 @@ Common application servers include Apache Tomcat, JBoss, WebSphere, and WebLogic
 
 Web Server: Serves static content (like HTML, CSS, JavaScript, images).
 Application Server: Handles dynamic content and business logic (like processing data from databases and generating responses).
+
 2.Functionality:
 
 Web Server: Limited to handling HTTP requests and responses.
 Application Server: Provides additional services such as data processing, transaction management, and messaging.
+
 3.Content:
 
 Web Server: Ideal for serving static content directly.
 Application Server: Suitable for generating and serving dynamic content, typically interacting with databases and other services.
+
 4.Complexity:
 
 Web Server: Simpler and generally faster for static content delivery.
 Application Server: More complex due to the need to handle application logic and various services.
+
 5.Examples:
 
 Web Server: Apache HTTP Server, Nginx, IIS.
 Application Server: Apache Tomcat (also acts as a web server), JBoss, WebSphere, WebLogic.
+
 ### Simplified Analogy
 Think of a web server as a library. When you request a book (static content), the librarian (web server) finds it on the shelf and hands it to you.
 
