@@ -17,23 +17,23 @@ Middleware Services: It often provides services like transaction management, mes
 Common application servers include Apache Tomcat, JBoss, WebSphere, and WebLogic.
 
 ## Differences Between Web Server and Application Server
-Purpose:
+1. Purpose:
 
 Web Server: Serves static content (like HTML, CSS, JavaScript, images).
 Application Server: Handles dynamic content and business logic (like processing data from databases and generating responses).
-Functionality:
+2.Functionality:
 
 Web Server: Limited to handling HTTP requests and responses.
 Application Server: Provides additional services such as data processing, transaction management, and messaging.
-Content:
+3.Content:
 
 Web Server: Ideal for serving static content directly.
 Application Server: Suitable for generating and serving dynamic content, typically interacting with databases and other services.
-Complexity:
+4.Complexity:
 
 Web Server: Simpler and generally faster for static content delivery.
 Application Server: More complex due to the need to handle application logic and various services.
-Examples:
+5.Examples:
 
 Web Server: Apache HTTP Server, Nginx, IIS.
 Application Server: Apache Tomcat (also acts as a web server), JBoss, WebSphere, WebLogic.
