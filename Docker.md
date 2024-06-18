@@ -1,5 +1,7 @@
+
 # What is Docker?
       Docker is like a virtual box for your application. 
+
 ## Key Concepts
 
 * Containers: These are lightweight, stand-alone, and executable packages of software that include everything needed to run an application: code, 
