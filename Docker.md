@@ -1,5 +1,5 @@
 # What is Docker?
-     
+      Docker is like a virtual box for your application. let consider we have a toy (application) and it needs certain batteries (dependencies) to work. Docker puts the toy and batteries together in a box (container) so we can easily share it with others or run it on different machines without worrying if they have the right batteries.
 
 ## Key Concepts
 
